@@ -1,10 +1,10 @@
 {
   "app": "AI生活助理",
-  "versionName": "2.14.31",
-  "versionCode": 352,
-  "tag": "v2.14.31",
-  "releaseNotes": "・新增開啟時自動檢查新版，有新版會跳出提醒，可下載更新、稍後提醒或略過此版\n・設定頁版本資訊旁加「檢查更新」按鈕\n・覆蓋安裝即可，資料與設定保留",
-  "apkUrl": "https://github.com/sunup0921-dev/ai-life-assistant-releases/raw/main/apk/AiLifeAssistant-v2.14.31.apk",
-  "sha256": "d82fa4a11e3a288c3b3fd0b5839dfa445a6f462d7c763ed5a3193746a0d6026a",
-  "publishedAt": "2026-12-15T05:01:47+00:00"
+  "versionName": "2.14.32",
+  "versionCode": 353,
+  "tag": "v2.14.32",
+  "releaseNotes": "・新版提醒視窗可上下捲動，說明再長、螢幕再窄都不會被切掉\n・「下載更新」只從自己的公開發布庫下載，網址不符就改開發布頁\n・覆蓋安裝即可，資料與設定保留",
+  "apkUrl": "https://github.com/sunup0921-dev/ai-life-assistant-releases/raw/main/apk/AiLifeAssistant-v2.14.32.apk",
+  "sha256": "3b91c3d399b64d3a33ec031bc9ee327ad71108dc501db399c60af1210396e679",
+  "publishedAt": "2026-12-15T05:46:21+00:00"
 }
