@@ -4,7 +4,7 @@
   "versionCode": 352,
   "tag": "v2.14.31",
   "releaseNotes": "・新增開啟時自動檢查新版，有新版會跳出提醒，可下載更新、稍後提醒或略過此版\n・設定頁版本資訊旁加「檢查更新」按鈕\n・覆蓋安裝即可，資料與設定保留",
-  "apkUrl": "https://github.com/sunup0921-dev/ai-life-assistant-releases/releases/download/v2.14.31/AiLifeAssistant-v2.14.31.apk",
+  "apkUrl": "https://github.com/sunup0921-dev/ai-life-assistant-releases/raw/main/apk/AiLifeAssistant-v2.14.31.apk",
   "sha256": "d82fa4a11e3a288c3b3fd0b5839dfa445a6f462d7c763ed5a3193746a0d6026a",
   "publishedAt": "2026-12-15T05:01:47+00:00"
 }
